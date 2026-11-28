@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useState, useRef, useEffect } from "react";
 import Navbar from "../components/Navbar";
-import FloatingFormulaBook from "../components/FloatingFormulaBook";
 import Footer from "../components/Footer";
+import HeroSection from "@/components/HeroSection";
 
 export const pyqs = [
   {
@@ -366,91 +366,9 @@ export default function HomePage() {
       <Navbar />
 
       {/* =====================================================
-          1. HERO SECTION WITH 3D FLOATING FORMULA BOOK
-      ====================================================== */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-blue-50/30 px-5 py-12 sm:px-8 lg:py-20">
-        <div className="pointer-events-none absolute -left-40 top-1/4 h-96 w-96 rounded-full bg-blue-600/10 blur-[120px]" />
-        <div className="pointer-events-none absolute -right-40 top-1/3 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
-
-        <div className="relative z-10 mx-auto max-w-7xl">
-          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="text-center lg:col-span-7 lg:text-left">
-              <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-50 px-4 py-1.5 text-xs font-semibold text-cyan-700 shadow-sm sm:text-sm">
-                <span className="flex h-2 w-2 rounded-full bg-cyan-500 animate-ping" />
-                <span>UnivGeeks - Students ka Platform</span>
-              </div>
-
-              <h1 className="mt-6 text-4xl font-extrabold leading-[1.15] tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
-                AB PADHEGA{" "}
-                <span className="block sm:inline bg-gradient-to-r from-cyan-600 via-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                  RAJASTHAN
-                </span>
-              </h1>
-
-              <p className="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">
-                Resources Kisi ki majboori nahi kisi ki padhai ki wajah banne
-                chaiye
-              </p>
-
-              <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row lg:justify-start">
-                <Link
-                  href="/notes"
-                  className="group relative flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 px-8 py-4 text-base font-bold text-white shadow-[0_10px_25px_rgba(244,63,94,0.30)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_15px_35px_rgba(251,146,60,0.45)] active:scale-95 sm:w-auto"
-                >
-                  <span className="text-lg">📝</span>
-                  <span>Explore Notes</span>
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">
-                    →
-                  </span>
-                </Link>
-
-                <Link
-                  href="/pyqs"
-                  className="group flex w-full items-center justify-center gap-2.5 rounded-2xl border border-slate-200 bg-white px-7 py-4 text-base font-bold text-slate-800 shadow-sm backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-400 hover:bg-cyan-50/50 sm:w-auto"
-                >
-                  <span className="text-lg">📝</span>
-                  <span>13+ Years PYQs</span>
-                </Link>
-              </div>
-
-              <div className="mt-10 grid grid-cols-2 gap-3 border-t border-slate-200/80 pt-6 sm:grid-cols-4">
-                <div className="rounded-xl border border-slate-200/80 bg-white p-3.5 shadow-sm text-center lg:text-left">
-                  <div className="text-2xl font-black text-cyan-600">13+</div>
-                  <div className="mt-0.5 text-xs text-slate-500 font-medium">
-                    Years PYQs
-                  </div>
-                </div>
-                <div className="rounded-xl border border-slate-200/80 bg-white p-3.5 shadow-sm text-center lg:text-left">
-                  <div className="text-2xl font-black text-blue-600">100%</div>
-                  <div className="mt-0.5 text-xs text-slate-500 font-medium">
-                    Free Study Notes
-                  </div>
-                </div>
-                <div className="rounded-xl border border-slate-200/80 bg-white p-3.5 shadow-sm text-center lg:text-left">
-                  <div className="text-2xl font-black text-indigo-600">
-                    Class 10-12
-                  </div>
-                  <div className="mt-0.5 text-xs text-slate-500 font-medium">
-                    RBSE & State
-                  </div>
-                </div>
-                <div className="rounded-xl border border-slate-200/80 bg-white p-3.5 shadow-sm text-center lg:text-left">
-                  <div className="text-2xl font-black text-amber-500">
-                    Chapter-Wise
-                  </div>
-                  <div className="mt-0.5 text-xs text-slate-500 font-medium">
-                    Organized
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="relative hidden justify-center lg:flex lg:col-span-5">
-              <FloatingFormulaBook />
-            </div>
-          </div>
-        </div>
-      </section>
+    1. HERO SECTION WITH 3D FLOATING FORMULA BOOK
+====================================================== */}
+  <HeroSection/>
 
       {/* =====================================================
           2. SUCCESS PANEL (TOPPERS & ACHIEVERS SECTION)
