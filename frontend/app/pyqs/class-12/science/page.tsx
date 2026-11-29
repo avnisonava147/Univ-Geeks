@@ -583,19 +583,23 @@ export default function PYQsPage() {
 
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
 
-          {filteredPYQs.map((pyq) => (
-            <PYQCard
-              key={`${pyq.className}-${pyq.subject}`}
-              subject={pyq.subject}
-              className={pyq.className}
-              years={pyq.years}
-              thumbnail={pyq.thumbnail}
-            />
-          ))}
+<div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
 
-        </div>
+  {filteredPYQs.map((pyq) => (
+    <PYQCard
+      key={`${pyq.className}-${pyq.subject}`}
+      subject={pyq.subject}
+      className={pyq.className}
+      classLevel="class-12"
+      years={pyq.years}
+      thumbnail={pyq.thumbnail}
+      // thumbnailAspect="5/8"
+    />
+  ))}
+
+</div>
+
 
       </section>
 

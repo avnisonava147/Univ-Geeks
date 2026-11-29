@@ -23,13 +23,15 @@ export default function PYQCard({
   const subjectHref = `/pyqs/${classLevel}/${subjectSlug}`;
 
   return (
-    <div className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+
       {/* Thumbnail */}
-      <div className="relative h-64 overflow-hidden bg-slate-100 sm:h-72">
+      <div className="relative aspect-[3/4] w-full shrink-0 overflow-hidden bg-slate-100">
         <img
           src={thumbnail}
           alt={`${className} ${subject} PYQ`}
-          className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-fill"
         />
 
         {/* Class Badge */}
@@ -39,19 +41,22 @@ export default function PYQCard({
       </div>
 
       {/* Content */}
-      <div className="p-5">
-        <h2 className="text-xl font-bold text-slate-900">
-          {className} {subject}
-        </h2>
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
 
-        <p className="mt-1 text-sm text-slate-500">
-          RBSE | Previous Year Question Papers
-        </p>
+        <div>
+          <h2 className="text-lg font-bold text-slate-900 sm:text-xl">
+            {className} {subject}
+          </h2>
+
+          <p className="mt-1 text-sm text-slate-500">
+            RBSE | Previous Year Question Papers
+          </p>
+        </div>
 
         {/* Years Info */}
-        <div className="mt-5 flex items-center justify-between rounded-xl bg-blue-50 px-4 py-4">
+        <div className="mt-5 flex items-center justify-between gap-2 rounded-xl bg-blue-50 px-3 py-3 sm:px-4 sm:py-4">
           <div>
-            <p className="text-sm font-bold text-slate-900">
+            <p className="text-xs font-bold text-slate-900 sm:text-sm">
               {years.length} Years of PYQs
             </p>
 
@@ -72,11 +77,12 @@ export default function PYQCard({
         {/* Button */}
         <Link
           href={subjectHref}
-          className="mt-4 block w-full rounded-xl bg-blue-600 px-4 py-3 text-center font-semibold text-white transition hover:bg-blue-700"
+          className="mt-4 block w-full rounded-xl bg-blue-600 px-4 py-3 text-center font-semibold text-white transition-colors duration-300 hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-200"
         >
           View Papers →
         </Link>
+
       </div>
-    </div>
+    </article>
   );
 }
