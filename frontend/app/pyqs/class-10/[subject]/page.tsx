@@ -265,7 +265,7 @@ export default async function SubjectPage({ params }: PageProps) {
           FEATURE CARDS
       ====================================================== */}
 
-      <section className="mx-auto max-w-[1400px] px-4 py-3 sm:px-8 sm:py-5 lg:px-10">
+      {/* <section className="mx-auto max-w-[1400px] px-4 py-3 sm:px-8 sm:py-5 lg:px-10">
         <div className="grid grid-cols-2 gap-2.5 sm:gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <FeatureCard
             icon="📖"
@@ -291,7 +291,7 @@ export default async function SubjectPage({ params }: PageProps) {
             description="Find papers in a few clicks"
           />
         </div>
-      </section>
+      </section> */}
 
       {/* =====================================================
           MAIN CONTENT
@@ -299,7 +299,7 @@ export default async function SubjectPage({ params }: PageProps) {
 
       <section
         id="chapters"
-        className="mx-auto max-w-[1400px] px-4 pb-14 sm:px-8 lg:px-10"
+        className="mx-auto max-w-[1400px] px-4 pt-8 pb-14 sm:px-8 sm:pt-10 lg:px-10"
       >
         <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_350px]">
           {/* LEFT COLUMN */}
@@ -400,7 +400,7 @@ export default async function SubjectPage({ params }: PageProps) {
 
           <aside className="space-y-5">
             {/* Table of Contents */}
-            <SidebarCard title="📖 Table of Contents">
+            {/* <SidebarCard title="📖 Table of Contents">
               <div className="space-y-1">
                 <TOCItem active>Overview</TOCItem>
 
@@ -414,7 +414,7 @@ export default async function SubjectPage({ params }: PageProps) {
 
                 <TOCItem>FAQs</TOCItem>
               </div>
-            </SidebarCard>
+            </SidebarCard> */}
 
             {/* Help */}
             <SidebarCard title="🎧 Need Help?">
@@ -482,33 +482,33 @@ export default async function SubjectPage({ params }: PageProps) {
    COMPONENTS
 ============================================================ */
 
-function FeatureCard({
-  icon,
-  title,
-  description,
-}: {
-  icon: string;
-  title: string;
-  description: string;
-}) {
-  return (
-    <div className="flex items-center gap-2.5 sm:gap-4 rounded-xl sm:rounded-2xl border border-slate-200 bg-white p-3 sm:p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
-      <div className="flex h-9 w-9 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-lg sm:rounded-xl bg-blue-50 text-lg sm:text-2xl">
-        {icon}
-      </div>
+// function FeatureCard({
+//   icon,
+//   title,
+//   description,
+// }: {
+//   icon: string;
+//   title: string;
+//   description: string;
+// }) {
+//   return (
+//     <div className="flex items-center gap-2.5 sm:gap-4 rounded-xl sm:rounded-2xl border border-slate-200 bg-white p-3 sm:p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+//       <div className="flex h-9 w-9 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-lg sm:rounded-xl bg-blue-50 text-lg sm:text-2xl">
+//         {icon}
+//       </div>
 
-      <div className="min-w-0">
-        <h3 className="text-xs sm:text-base font-extrabold text-slate-900 truncate">
-          {title}
-        </h3>
+//       <div className="min-w-0">
+//         <h3 className="text-xs sm:text-base font-extrabold text-slate-900 truncate">
+//           {title}
+//         </h3>
 
-        <p className="mt-0.5 sm:mt-1 text-[11px] sm:text-sm text-slate-500 truncate sm:whitespace-normal">
-          {description}
-        </p>
-      </div>
-    </div>
-  );
-}
+//         <p className="mt-0.5 sm:mt-1 text-[11px] sm:text-sm text-slate-500 truncate sm:whitespace-normal">
+//           {description}
+//         </p>
+//       </div>
+//     </div>
+//   );
+// }
 
 function InfoBox({
   icon,
