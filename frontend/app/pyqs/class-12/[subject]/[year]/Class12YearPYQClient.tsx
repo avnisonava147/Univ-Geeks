@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 import { FileText } from "lucide-react";
 import { getClass12Chapters } from "@/app/notes/data/notesData";
 import { getApiBaseUrl } from "@/app/_lib/apiConfig";
+import { PaperLike, PaperDiscussion } from "@/components/PaperCommunity";
 
 const subjectNames: Record<string, string> = {
   physics: "Physics",
@@ -450,25 +451,21 @@ export default function Class12YearPYQClient({
 
                 <div className="mt-5">
                   <PaperActions title={paper.title} pdfUrl={paper.pdfUrl} />
+
+                  <div className="mt-3">
+                    <PaperLike
+                      paperId={`class-12-${subjectKey}-${year}-${paper.id || `${paper.type}-${idx}`}`}
+                    />
+                  </div>
                 </div>
               </article>
             ))}
           </div>
         </section>
 
-        {/* Study Tip */}
-        <section className="mt-7 rounded-2xl border border-blue-100 bg-blue-50 p-5">
-          <div className="flex gap-3">
-            <div className="text-xl">💡</div>
-            <div>
-              <h3 className="font-bold text-blue-900">Study Tip</h3>
-              <p className="mt-1 text-sm leading-6 text-blue-800">
-                Choose your preferred medium and practice the question paper
-                to prepare for your board examination.
-              </p>
-            </div>
-          </div>
-        </section>
+        <PaperDiscussion
+          discussionId={`class-12-${subjectKey}-${year}-${formattedChapter || "full-paper"}`}
+        />
 
         {/* Bottom Buttons */}
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-between">
