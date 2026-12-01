@@ -652,6 +652,45 @@ export const class12Subjects: Record<Stream, Subject[]> = {
         "Social Movements",
       ]),
     },
+
+        {
+      name: "English Literature",
+      icon: "A",
+      style: "bg-purple-50 text-purple-600",
+      chapters: makeChapters("class-12/english-literature", [
+         "Short Stories: I Sell My Dreams",
+        "Short Stories: Eveline",
+        "Short Stories: A Wedding in Brownsville",
+        "Short Stories: Tomorrow",
+        "Short Stories: One Centimetre",
+        "Poetry: A Lecture Upon the Shadow",
+        "Poetry: Poems by Milton",
+        "Poetry: Poems by Blake",
+        "Poetry: Kubla Khan",
+        "Poetry: Trees",
+        "Poetry: The Wild Swans at Coole",
+        "Poetry: Time and Time Again",
+        "Poetry: Blood",
+        "Non-Fiction: Freedom",
+        "Non-Fiction: The Mark on the Wall",
+        "Non-Fiction: Film-making",
+        "Non-Fiction: The Why of the Novel",
+        "Drama: Chandalika",
+        "Drama: Broken Images",
+        "Novel: Inside the Haveli",
+
+      ]),
+    },
+    {
+      name: "Hindi Sahitya",
+      icon: "अ",
+      style: "bg-pink-50 text-pink-600",
+      chapters: makeChapters("class-12/hindi-sahitya", [
+        // Add your chapter names here
+      ]),
+    },
+
+
     {
       name: "Class 12 Syllabus",
       icon: "💻",

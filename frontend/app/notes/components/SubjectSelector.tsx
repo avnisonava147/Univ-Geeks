@@ -50,6 +50,8 @@ const subjectColors: Record<string, string> = {
   "Political Science": "#E8604C",
   Geography: "#06B6D4",
   Sociology: "#EC4899",
+  "English Literature": "#8B5CF6",
+  "Hindi Sahitya": "#EC4899",
 };
 
 const class10SubjectBanners: Record<string, string> = {
@@ -84,6 +86,8 @@ const class12ArtsBanners: Record<string, string> = {
   "Political Science": "/class-12-political-science.jpeg",
   Geography: "/class-12-geography.jpeg",
   Sociology: "/class-12-sociology.jpeg",
+  "English Literature": "/class-12-english-literature.jpg",
+  "Hindi Sahitya": "/class-12-hindi-sahitya.jpg",
   "Class 12 Syllabus": "/class-10-syllabus.png",
 };
 
@@ -144,6 +148,14 @@ function getSubjectIcon(subject: string) {
 
     default:
       return <BookOpen size={26} strokeWidth={2} />;
+    
+        case "English":
+    case "English Literature":
+      return <BookOpen size={26} strokeWidth={2} />;
+
+    case "Hindi":
+    case "Hindi Sahitya":
+      return <Languages size={26} strokeWidth={2} />;  
   }
 }
 
