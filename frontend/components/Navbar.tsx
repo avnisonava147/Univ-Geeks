@@ -11,6 +11,7 @@ const navItems = [
   { label: "PYQs", href: "/pyqs" },
   
   { label: "Notes", href: "/notes" },
+  { label: "DailyQuiz", href: "/daily-quiz" },
   { label: "Important PDFs", href: "/important-pdfs" },
   { label: "Contact Us", href: "/contact" },
   { label: "About Us", href: "/about" },

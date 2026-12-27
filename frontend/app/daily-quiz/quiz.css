@@ -1,0 +1,142 @@
+/* =====================================
+   UNIVGEEKS DAILY QUIZ
+   Premium White + Purple Theme
+   Compatible with existing page.tsx
+===================================== */
+
+/* PAGE */
+
+.quiz-page {
+  min-height: 100vh;
+  background: #f8f7fc;
+  color: #242033;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* PAGE TITLE */
+
+.quiz-page h1 {
+  font-weight: 800;
+}
+
+.quiz-page h2,
+.quiz-page h3 {
+  color: #242033;
+  font-weight: 750;
+}
+
+/* CLASS / STREAM / SUBJECT CARDS */
+
+.quiz-page section > div[style*="grid"] {
+  margin-top: 25px;
+}
+
+.quiz-page section button {
+  background: #ffffff;
+  border: 1px solid #e9e4f5;
+  border-radius: 18px;
+  padding: 25px;
+  cursor: pointer;
+  text-align: left;
+  color: #242033;
+  transition: all 0.3s ease;
+  animation: quizFadeIn 0.5s ease both;
+}
+
+.quiz-page section button:hover {
+  transform: translateY(-6px);
+  border-color: #7046c8;
+  box-shadow: 0 12px 30px rgba(112, 70, 200, 0.12);
+}
+
+/* BACK BUTTON */
+
+.quiz-page button {
+  font-family: Arial, sans-serif;
+}
+
+/* QUIZ OPTIONS */
+
+.quiz-page section button:hover {
+  border-color: #7046c8;
+}
+
+/* QUIZ QUESTION AREA */
+
+.quiz-page section[style*="maxWidth"] {
+  box-shadow: 0 8px 30px rgba(50, 30, 90, 0.04);
+}
+
+/* RESULT AREA */
+
+.quiz-page section[style*="textAlign"] {
+  box-shadow: 0 8px 30px rgba(50, 30, 90, 0.04);
+}
+
+/* ANIMATION */
+
+@keyframes quizFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+  .quiz-page > div {
+    padding: 30px 18px;
+  }
+
+  .quiz-page header nav {
+    gap: 15px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .quiz-page header {
+    padding: 15px 18px;
+  }
+
+  .quiz-page header > a {
+    font-size: 22px !important;
+  }
+
+  .quiz-page header nav {
+    gap: 13px;
+  }
+
+  .quiz-page header nav a {
+    font-size: 13px;
+  }
+
+  .quiz-page > div {
+    padding: 25px 15px;
+  }
+
+  .quiz-page section button {
+    padding: 20px;
+  }
+
+  .quiz-page section[style*="maxWidth"] {
+    padding: 20px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+.quiz-page button:focus-visible,
+.quiz-page a:focus-visible {
+  outline: 3px solid #a58ae7;
+  outline-offset: 3px;
+}
